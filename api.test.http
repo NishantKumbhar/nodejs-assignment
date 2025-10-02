@@ -1,0 +1,29 @@
+### Health
+GET http://localhost:3000/
+
+### Create a user
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "name": "Nishant",
+  "email": "nishantkumbhar300@gmail.com"
+}
+
+### List all users
+GET http://localhost:3000/api/users
+
+### Get by id (change 1 to the id you got from Create)
+GET http://localhost:3000/api/users/1
+
+### Update by id
+PUT http://localhost:3000/api/users/1
+Content-Type: application/json
+
+{
+  "name": "Yogesh",
+  "email": "yogesh@gmail.com"
+}
+
+### Delete by id
+DELETE http://localhost:3000/api/users/1
